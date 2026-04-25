@@ -62,7 +62,7 @@ uv run streamlit run app.py
 
 ## Persistencia da conversa
 
-- O id da sessao ativa da UI fica salvo em `.streamlit/ui_chat_state/active_session.json`.
+- O id da sessao ativa da UI fica salvo em `data/ui_state/active_session.json`.
 - O historico conversacional do agente fica salvo pelo `SQLiteSession` em `data/agents_sdk_sessions.db`.
 - Se existir um banco legado em `.streamlit/agents_sdk_sessions.db`, o app migra esse arquivo automaticamente no primeiro acesso.
 - Recarregar a pagina nao perde a conversa atual.

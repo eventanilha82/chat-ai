@@ -17,7 +17,7 @@ logger.propagate = False
 RUNTIME_ERROR_MESSAGE = "Nao consegui completar a resposta agora. Tente novamente em instantes."
 TIMEOUT_ERROR_MESSAGE = "A resposta demorou demais e foi interrompida. Tente novamente."
 CONFIG_ERROR_MESSAGE = "A configuracao do agente esta invalida. Revise o .env e tente novamente."
-UI_STATE_DIR = Path(".streamlit/ui_chat_state")
+UI_STATE_DIR = Path("data/ui_state")
 ACTIVE_SESSION_FILE_NAME = "active_session.json"
 
 
