@@ -115,8 +115,8 @@ def _log_value(value: Any) -> str:
     if isinstance(value, bool):
         return "sim" if value else "nao"
     text = str(value)
-    if len(text) > 36:
-        text = f"{text[:33].rstrip()}..."
+    if len(text) > 96:
+        text = f"{text[:93].rstrip()}..."
     if any(char.isspace() for char in text):
         text = repr(text)
     return escape(text)
